@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부부가 산에 올라가면 = 쁏</title>
+<meta name="description" content="시뮬레이터, 게임, 캐릭터 도구, 움직이는 이미지 메이커 등의 직접 만든 사이트를 모았습니다. 이름이나 쓰임새로 찾아 바로 실행할 수 있습니다.">
+<link rel="canonical" href="{{site}}">
+<meta property="og:type" content="website"><meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="부부가 산에 올라가면 = 쁏"><meta property="og:description" content="시뮬레이터부터 창작 도구까지.">
+<meta property="og:url" content="{{site}}"><meta property="og:image" content="{{site}}img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23bfe4f3'/%3E%3Cpath d='M32 20 C28 36 18 50 6 60 H22 C28 54 31 48 32 43 C33 48 36 54 42 60 H58 C46 50 36 36 32 20Z' fill='%231f6b46'/%3E%3Crect x='12' y='8' width='16' height='14' rx='6' fill='%232f8558'/%3E%3Crect x='36' y='8' width='16' height='14' rx='6' fill='%238dbb45'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.8/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#fff,#101b16);--ink:light-dark(#123026,#e9f2ec);--mute:light-dark(#4b6257,#a9bcb0);--line:light-dark(#d3ddd4,#2c3f35);
+--sky:light-dark(#bfe4f3,#14294a);--sky2:light-dark(#eef9f6,#2c4a66);--meadow:light-dark(#dfeba6,#1c3326);--forest:#163c2d;--coral:#ff6a48;--btn:light-dark(#163c2d,#dfeba6);--btnink:light-dark(#fff,#123026)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:136px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+h1,h2,h3,h4,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}img{display:block;width:100%;height:auto}a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3{font-family:"Do Hyeon","Pretendard Variable",sans-serif;font-weight:400;line-height:1.12}h2{font-size:clamp(32px,4.4vw,46px)}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;background:var(--btn);color:var(--btnink);font-weight:650;text-decoration:none}.btn:hover{text-decoration:underline}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-60px;z-index:9}.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip btn" href="#works">작품 목록으로 건너뛰기</a>
+
+<style>
+.hero{position:relative;overflow:hidden;background:linear-gradient(var(--sky),var(--sky2) 78%)}
+.hero>svg{position:absolute;left:0;bottom:-1px;width:100%}
+.back{height:56%;z-index:0}.front{height:112px;z-index:2}
+.top{position:relative;z-index:3;display:flex;justify-content:flex-end;gap:4px;padding-top:12px}.top a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600}.top a:hover{text-decoration:underline}
+.in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;min-height:clamp(470px,58vw,600px)}
+.intro{align-self:center;padding-bottom:110px}
+.intro h1{font-size:clamp(40px,5.6vw,68px)}.intro p{margin-top:18px;max-width:30em;font-size:clamp(16px,1.5vw,18px)}
+.intro .go{margin-top:26px}.go{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.go a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.glyph{justify-self:center;width:min(100%,430px);margin-bottom:38px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}.glyph svg{display:block;width:100%;height:auto;overflow:visible}
+.hill1{fill:light-dark(#a9d6b4,#26493d)}.hill2{fill:light-dark(#8cc398,#1f3f34)}.cloud{fill:light-dark(#fff,#3a5878);opacity:.9}.seed{fill:light-dark(#5e9a6d,#3d6b56)}.near{fill:var(--meadow)}.seed2{fill:light-dark(#a9bf57,#33553f)}
+.mount{fill:light-dark(#1f6b46,#3c8f65)}.shade{fill:light-dark(#185739,#2f7652)}.deck{fill:none;stroke:light-dark(#57a877,#5fb389);stroke-width:28;stroke-linecap:round}.one{fill:light-dark(#2f8558,#7cc99a)}.two{fill:light-dark(#8dbb45,#b9d96f)}.skin{fill:#f6fbe9}.face{fill:#123026}
+.l{animation:left 2s both}.r{animation:right 2s both}
+@keyframes left{0%{transform:translate(-150px,330px)}18%{transform:translate(-112px,236px) rotate(-7deg)}36%{transform:translate(-78px,160px) rotate(5deg)}54%{transform:translate(-50px,84px) rotate(-6deg)}72%{transform:translate(-22px,4px) rotate(4deg)}86%{transform:translate(-4px,-34px)}100%{transform:none}}
+@keyframes right{0%,8%{transform:translate(150px,330px)}26%{transform:translate(112px,236px) rotate(7deg)}44%{transform:translate(78px,160px) rotate(-5deg)}62%{transform:translate(50px,84px) rotate(6deg)}78%{transform:translate(22px,4px) rotate(-4deg)}90%{transform:translate(4px,-34px)}100%{transform:none}}
+.l,.r{transform-box:fill-box;transform-origin:50% 100%}
+@media(max-width:700px){.in{grid-template-columns:minmax(0,1fr);gap:0;min-height:0}.intro{padding:22px 0 0}.glyph{width:min(66vw,270px);margin:18px auto 34px}.front{height:74px}.back{height:40%}.top{justify-content:flex-start;margin-left:-12px}}
+</style>
+<header class="hero">
+<svg class="back" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="cloud" d="M70 92q8-44 62-44 52 0 78 30 64 4 64 28H66q-4-8 4-14ZM1180 56q22-6 46-4 18-26 62-20 50 2 74 34-4 20-60 22-88 2-122-32Z"/><path class="hill1" d="M0 190q190-96 420 10t420-46q260-90 600 50v170H0Z"/><path class="hill2" d="M0 262q300-90 640 0t800-40v150H0Z"/><g class="seed"><path d="M120 190h9v18h-9zM300 176h9v18h-9zM470 232h9v18h-9zM640 176h9v18h-9zM820 200h9v18h-9zM1250 160h9v18h-9zM1370 210h9v18h-9zM210 262h9v18h-9zM560 276h9v18h-9zM1290 262h9v18h-9z"/></g></svg>
+<nav class="top wrap" aria-label="주 메뉴"><a href="#featured">대표작</a><a href="#works">전체 작품</a><a href="#about">소개와 연락처</a></nav>
+<div class="in wrap">
+<div class="intro"><h1>부부가 산에 올라가면</h1>
+<p>쁏입니다. 게임, 코딩, TRPG와 창작을 좋아합니다. 혼자서도, 둘이서도, 100명이서도 즐길 수 있는 재미를 추구합니다.</p>
+<p class="go"><a class="btn" href="#works">작품 찾아보기</a><a id="lucky" href="#works">아무거나 하나 열기</a></p></div>
+<button class="glyph" id="glyph" type="button" aria-label="쁏. 부부가 산에 올라가는 장면 다시 보기">
+<svg viewBox="0 0 440 520" aria-hidden="true"><path class="mount" d="M220 224C192 228 172 264 154 296 114 366 62 446 0 520H128C168 474 204 424 220 372 236 424 272 474 312 520H440C378 446 326 366 286 296 268 264 248 228 220 224Z"/><path class="shade" d="M220 224C248 228 268 264 286 296 326 366 378 446 440 520H376C318 446 262 340 220 224Z"/><path class="deck" d="M86 192H354M177 192C177 232 171 262 156 290M263 192C263 232 269 262 284 290"/>
+<g class="l"><path class="one" d="M104 76a13 13 0 0 1 26 0v12q0 10 10 10h22q10 0 10-10V76a13 13 0 0 1 26 0v66q0 36-36 36h-22q-36 0-36-36Z"/><rect class="skin" x="126" y="112" width="50" height="40" rx="18"/><ellipse class="face" cx="141" cy="132" rx="4" ry="6.5"/><ellipse class="face" cx="161" cy="132" rx="4" ry="6.5"/></g>
+<g class="r"><path class="two" d="M242 76a13 13 0 0 1 26 0v12q0 10 10 10h22q10 0 10-10V76a13 13 0 0 1 26 0v66q0 36-36 36h-22q-36 0-36-36Z"/><rect class="skin" x="264" y="112" width="50" height="40" rx="18"/><ellipse class="face" cx="279" cy="132" rx="4" ry="6.5"/><ellipse class="face" cx="299" cy="132" rx="4" ry="6.5"/></g></svg></button>
+</div>
+<svg class="front" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path class="near" d="M0 46q200-52 470-14t470-6q260-34 500 24v70H0Z"/></svg>
+</header>
+
+<main>
+<style>
+.featured{background:var(--meadow);padding-block:clamp(28px,4vw,52px) clamp(48px,7vw,88px)}
+.featured h2+p{margin-top:10px;max-width:38em}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,64px) clamp(24px,3.4vw,44px);margin-top:32px}
+.shot{display:block;border-radius:10px;overflow:hidden;border:1px solid light-dark(#b9c97a,#35543f)}
+.say{margin-top:18px}.say h3{font-size:clamp(25px,2.6vw,31px)}.say>p{margin-top:8px}
+dl{margin-top:16px;border-top:2px solid var(--ink)}dl div{display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid light-dark(#b9c97a,#35543f)}dt{font-weight:700}
+.say .dates{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:6px;font-size:15px;color:light-dark(#44592f,#a9bcb0);font-variant-numeric:tabular-nums}.keys{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:14px;font-weight:700}
+.say .go{margin-top:14px}
+.feat:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,3.4vw,44px);align-items:center}.feat:first-child .say{margin-top:0}
+@media(max-width:860px){.feat:first-child{display:block}.feat:first-child .say{margin-top:18px}}
+@media(max-width:700px){.feats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="featured" id="featured"><div class="wrap"><h2>대표작</h2><p>왜 만들었고 어떻게 즐기는지 소개합니다.</p>
+<div class="feats">
+{{featured}}
+</div></div></section>
+
+<style>
+.works{min-height:100vh;padding-block:clamp(44px,6vw,76px) clamp(48px,7vw,96px)}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);margin-top:20px}
+.bar .wrap{display:grid;grid-template-columns:minmax(190px,220px) minmax(0,1fr);gap:12px;align-items:center;padding-block:12px}
+.find{position:relative}.find input{width:100%;height:46px;padding:0 44px 0 14px;border:1.5px solid var(--ink);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit}.find input::placeholder{color:var(--mute);opacity:1}.find input::-webkit-search-cancel-button{display:none}
+.find button{position:absolute;right:1px;top:1px;width:44px;height:44px;border:0;background:none;color:inherit;font-size:22px;cursor:pointer}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 28px 4px 4px;margin:-4px;mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;text-decoration:none;font-weight:600;white-space:nowrap}.chip b{font-weight:500;color:var(--mute);font-variant-numeric:tabular-nums}.chip:hover{background:var(--meadow)}.chip[aria-current]{background:var(--btn);color:var(--btnink)}.chip[aria-current] b{color:inherit}
+.status{margin-top:20px;color:var(--mute)}.none{padding:56px 0;text-align:center}.none h3{font-size:28px}.none p{margin:8px 0 20px}.none button{border:0;font:inherit;font-weight:650;cursor:pointer}
+.group{padding-top:34px}.group header{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}.group h3{font-size:clamp(25px,2.6vw,31px)}.group header p{color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,262px),1fr));gap:30px 22px;margin-top:16px}
+.card{position:relative;display:flex;flex-direction:column}.pic{aspect-ratio:3/2;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--sky)}.pic img{height:100%;object-fit:cover}
+.plate{display:grid;place-items:center;height:100%;font:400 27px "Do Hyeon","Pretendard Variable",sans-serif}
+.card h4{margin-top:12px;font-size:17px;line-height:1.35;font-weight:700}.card h4 a{text-decoration:none}.card h4 a::after{content:"";position:absolute;inset:0;border-radius:10px}.card:hover h4 a{text-decoration:underline}.card:hover .pic{border-color:var(--ink)}
+.card h4 a:focus-visible{outline:none}.card h4 a:focus-visible::after{outline:3px solid var(--coral);outline-offset:4px}
+.card>p{margin-top:4px;font-size:15px;line-height:1.55}.card .meta{display:flex;justify-content:space-between;align-items:end;margin-top:auto;padding-top:8px;line-height:1.5;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}.meta a{position:relative;z-index:1;display:inline-flex;align-items:center;min-height:44px;margin-block:-6px}.meta .dates span{display:block}
+[hidden]{display:none!important}
+@media(min-width:861px){.chip{padding-inline:12px}}
+@media(max-width:860px){.bar .wrap{grid-template-columns:minmax(0,1fr);gap:8px;padding-block:10px 8px}}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr);gap:0;margin-top:10px}.card{display:grid;grid-template-columns:116px minmax(0,1fr);column-gap:14px;grid-template-rows:auto auto 1fr;padding:14px 0;border-bottom:1px solid var(--line)}.pic{grid-row:1/4;align-self:start}.card h4{margin-top:0}.plate{font-size:17px}.card .meta{margin:0;padding:0}}
+</style>
+<section class="works" id="works" aria-labelledby="works-h"><div class="wrap"><h2 id="works-h">전체 작품</h2></div>
+<div class="bar"><div class="wrap"><div class="find" id="find" hidden><label class="vh" for="q">작품 검색</label><input id="q" type="search" placeholder="이름, 쓰임새, 초성" autocomplete="off" enterkeyhint="search"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button></div>
+<nav class="chips" id="chips" aria-label="작품 분류">{{chips}}</nav></div></div>
+<div class="wrap"><p class="status vh" id="status" role="status"></p>
+<div class="none" id="none" hidden><h3>찾는 작품이 없습니다</h3><p>다른 낱말로 찾거나 전체 목록을 살펴보세요.</p><button class="btn" id="reset" type="button">전체 작품 보기</button></div>
+<div id="groups">
+{{groups}}
+</div></div></section>
+</main>
+
+<style>
+.about{background:var(--forest);color:#eef6e6;padding-block:clamp(44px,6vw,80px) 32px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px clamp(32px,6vw,88px)}.cols p{margin-top:16px;max-width:34em}
+.links a{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:baseline;padding:16px 0;border-top:1px solid #3e6a56;text-decoration:none}.links li:last-child a{border-bottom:1px solid #3e6a56}.links b{font:400 23px "Do Hyeon","Pretendard Variable",sans-serif}.links a:hover span{text-decoration:underline}.links span span{display:block;color:#bcd3c4;font-size:15px}
+.foot{margin-top:44px;color:#bcd3c4;font-size:14px}
+@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="about" id="about"><div class="wrap"><div class="cols"><div><h2>소개와 연락처</h2><p>친구모아 같은 관찰형 게임과 TRPG에서 얻은 아이디어를 웹에서 바로 돌아가는 형태로 만듭니다. 웹 작품은 설치 없이 열립니다.</p><p>오류 제보나 작업 문의는 X로 보내 주세요.</p></div>
+<ul class="links"><li><a href="https://x.com/bb_uu_t"><b>X</b><span>@bb_uu_t <span>문의와 새 소식</span></span></a></li><li><a href="https://www.postype.com/@bbyutt"><b>포스타입</b><span>@bbyutt <span>사용법과 TRPG 자료</span></span></a></li><li><a href="{{source}}"><b>GitHub</b><span>@bbyut <span>공개 소스 코드</span></span></a></li></ul></div>
+<p class="foot">닌텐도와 관련된 작품은 비공식 팬 도구이며 Nintendo와 관계가 없습니다. 화면 속 이름과 그림은 예시입니다.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),q=$('q'),chips=[...document.querySelectorAll('.chip')],groups=[...document.querySelectorAll('.group')],cards=[...document.querySelectorAll('.card')];
+const CHO='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+const cho=s=>[...s].map(c=>{const n=c.charCodeAt(0)-44032;return n>=0&&n<11172?CHO[Math.floor(n/588)]:c}).join('');
+const flat=s=>s.toLowerCase().normalize('NFC').replace(/[\s·,.]/g,'');
+for(const c of cards){c.k=flat(c.dataset.k);c.c=flat(cho(c.querySelector('h4').textContent))}
+let g='';
+const show=()=>{
+  const words=q.value.toLowerCase().split(/\s+/).map(flat).filter(Boolean);let n=0;
+  for(const c of cards){const ok=words.every(w=>/^[ㄱ-ㅎ]+$/.test(w)?c.c.includes(w):c.k.includes(w));c.hidden=!ok}
+  for(const s of groups){const k=s.querySelectorAll('.card:not([hidden])').length;s.hidden=(g&&s.id!==g)||!k;if(!s.hidden)n+=k}
+  for(const a of chips)a.dataset.g===g?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');
+  $('none').hidden=n>0;$('clear').hidden=!q.value;
+  const on=q.value.trim()||g;$('status').classList.toggle('vh',!on);
+  $('status').textContent=on?`작품 ${n}개`:`전체 작품 ${n}개`;
+};
+const top=()=>{const y=$('works').getBoundingClientRect().top+scrollY+$('works-h').parentNode.offsetHeight+60;if(scrollY>y)scrollTo({top:y,behavior:'instant'})};
+const pick=(id,move)=>{g=id;show();if(move)top();const a=chips.find(a=>a.dataset.g===id),b=$('chips');b.scrollTo({left:a.offsetLeft-b.offsetLeft-20,behavior:'smooth'})};
+$('chips').addEventListener('click',e=>{const a=e.target.closest('.chip');if(!a)return;e.preventDefault();pick(a.dataset.g,true);try{history.replaceState(null,'',a.hash)}catch{}});
+q.addEventListener('input',()=>{if(q.value&&g){g='';try{history.replaceState(null,'','#works')}catch{}}show();top()});
+const wipe=()=>{q.value='';show();q.focus()};
+$('clear').addEventListener('click',wipe);$('reset').addEventListener('click',()=>{q.value='';pick('',true)});
+q.addEventListener('keydown',e=>{if(e.key==='Escape')wipe()});
+addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){e.preventDefault();q.focus()}});
+const route=()=>{const id=location.hash.slice(1);if(groups.some(s=>s.id===id)){pick(id);$('works').scrollIntoView({behavior:'instant'})}};
+addEventListener('hashchange',route);
+$('find').hidden=false;show();route();
+const web=cards.filter(c=>c.querySelector('img')).map(c=>c.querySelector('h4 a').href),deal=()=>$('lucky').href=web[Math.floor(Math.random()*web.length)];
+deal();$('lucky').addEventListener('click',()=>setTimeout(deal,50));addEventListener('pageshow',deal);
+$('glyph').addEventListener('click',()=>{for(const e of document.querySelectorAll('.l,.r')){e.style.animation='none';e.getBoundingClientRect();e.style.animation=''}});
+}
+</script>
+</body>
+</html>

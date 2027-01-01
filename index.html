@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부부가 산에 올라가면 = 쁏</title>
+<meta name="description" content="시뮬레이터, 게임, 캐릭터 도구, 움직이는 이미지 메이커 등의 직접 만든 사이트를 모았습니다. 이름이나 쓰임새로 찾아 바로 실행할 수 있습니다.">
+<link rel="canonical" href="https://bbyut.com/">
+<meta property="og:type" content="website"><meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="부부가 산에 올라가면 = 쁏"><meta property="og:description" content="시뮬레이터부터 창작 도구까지.">
+<meta property="og:url" content="https://bbyut.com/"><meta property="og:image" content="https://bbyut.com/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23bfe4f3'/%3E%3Cpath d='M32 20 C28 36 18 50 6 60 H22 C28 54 31 48 32 43 C33 48 36 54 42 60 H58 C46 50 36 36 32 20Z' fill='%231f6b46'/%3E%3Crect x='12' y='8' width='16' height='14' rx='6' fill='%232f8558'/%3E%3Crect x='36' y='8' width='16' height='14' rx='6' fill='%238dbb45'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.8/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#fff,#101b16);--ink:light-dark(#123026,#e9f2ec);--mute:light-dark(#4b6257,#a9bcb0);--line:light-dark(#d3ddd4,#2c3f35);
+--sky:light-dark(#bfe4f3,#14294a);--sky2:light-dark(#eef9f6,#2c4a66);--meadow:light-dark(#dfeba6,#1c3326);--forest:#163c2d;--coral:#ff6a48;--btn:light-dark(#163c2d,#dfeba6);--btnink:light-dark(#fff,#123026)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:136px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+h1,h2,h3,h4,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}img{display:block;width:100%;height:auto}a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3{font-family:"Do Hyeon","Pretendard Variable",sans-serif;font-weight:400;line-height:1.12}h2{font-size:clamp(32px,4.4vw,46px)}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;background:var(--btn);color:var(--btnink);font-weight:650;text-decoration:none}.btn:hover{text-decoration:underline}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-60px;z-index:9}.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip btn" href="#works">작품 목록으로 건너뛰기</a>
+
+<style>
+.hero{position:relative;overflow:hidden;background:linear-gradient(var(--sky),var(--sky2) 78%)}
+.hero>svg{position:absolute;left:0;bottom:-1px;width:100%}
+.back{height:56%;z-index:0}.front{height:112px;z-index:2}
+.top{position:relative;z-index:3;display:flex;justify-content:flex-end;gap:4px;padding-top:12px}.top a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600}.top a:hover{text-decoration:underline}
+.in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;min-height:clamp(470px,58vw,600px)}
+.intro{align-self:center;padding-bottom:110px}
+.intro h1{font-size:clamp(40px,5.6vw,68px)}.intro p{margin-top:18px;max-width:30em;font-size:clamp(16px,1.5vw,18px)}
+.intro .go{margin-top:26px}.go{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.go a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.glyph{justify-self:center;width:min(100%,430px);margin-bottom:38px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}.glyph svg{display:block;width:100%;height:auto;overflow:visible}
+.hill1{fill:light-dark(#a9d6b4,#26493d)}.hill2{fill:light-dark(#8cc398,#1f3f34)}.cloud{fill:light-dark(#fff,#3a5878);opacity:.9}.seed{fill:light-dark(#5e9a6d,#3d6b56)}.near{fill:var(--meadow)}.seed2{fill:light-dark(#a9bf57,#33553f)}
+.mount{fill:light-dark(#1f6b46,#3c8f65)}.shade{fill:light-dark(#185739,#2f7652)}.deck{fill:none;stroke:light-dark(#57a877,#5fb389);stroke-width:28;stroke-linecap:round}.one{fill:light-dark(#2f8558,#7cc99a)}.two{fill:light-dark(#8dbb45,#b9d96f)}.skin{fill:#f6fbe9}.face{fill:#123026}
+.l{animation:left 2s both}.r{animation:right 2s both}
+@keyframes left{0%{transform:translate(-150px,330px)}18%{transform:translate(-112px,236px) rotate(-7deg)}36%{transform:translate(-78px,160px) rotate(5deg)}54%{transform:translate(-50px,84px) rotate(-6deg)}72%{transform:translate(-22px,4px) rotate(4deg)}86%{transform:translate(-4px,-34px)}100%{transform:none}}
+@keyframes right{0%,8%{transform:translate(150px,330px)}26%{transform:translate(112px,236px) rotate(7deg)}44%{transform:translate(78px,160px) rotate(-5deg)}62%{transform:translate(50px,84px) rotate(6deg)}78%{transform:translate(22px,4px) rotate(-4deg)}90%{transform:translate(4px,-34px)}100%{transform:none}}
+.l,.r{transform-box:fill-box;transform-origin:50% 100%}
+@media(max-width:700px){.in{grid-template-columns:minmax(0,1fr);gap:0;min-height:0}.intro{padding:22px 0 0}.glyph{width:min(66vw,270px);margin:18px auto 34px}.front{height:74px}.back{height:40%}.top{justify-content:flex-start;margin-left:-12px}}
+</style>
+<header class="hero">
+<svg class="back" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="cloud" d="M70 92q8-44 62-44 52 0 78 30 64 4 64 28H66q-4-8 4-14ZM1180 56q22-6 46-4 18-26 62-20 50 2 74 34-4 20-60 22-88 2-122-32Z"/><path class="hill1" d="M0 190q190-96 420 10t420-46q260-90 600 50v170H0Z"/><path class="hill2" d="M0 262q300-90 640 0t800-40v150H0Z"/><g class="seed"><path d="M120 190h9v18h-9zM300 176h9v18h-9zM470 232h9v18h-9zM640 176h9v18h-9zM820 200h9v18h-9zM1250 160h9v18h-9zM1370 210h9v18h-9zM210 262h9v18h-9zM560 276h9v18h-9zM1290 262h9v18h-9z"/></g></svg>
+<nav class="top wrap" aria-label="주 메뉴"><a href="#featured">대표작</a><a href="#works">전체 작품</a><a href="#about">소개와 연락처</a></nav>
+<div class="in wrap">
+<div class="intro"><h1>부부가 산에 올라가면</h1>
+<p>쁏입니다. 게임, 코딩, TRPG와 창작을 좋아합니다. 혼자서도, 둘이서도, 100명이서도 즐길 수 있는 재미를 추구합니다.</p>
+<p class="go"><a class="btn" href="#works">작품 찾아보기</a><a id="lucky" href="#works">아무거나 하나 열기</a></p></div>
+<button class="glyph" id="glyph" type="button" aria-label="쁏. 부부가 산에 올라가는 장면 다시 보기">
+<svg viewBox="0 0 440 520" aria-hidden="true"><path class="mount" d="M220 224C192 228 172 264 154 296 114 366 62 446 0 520H128C168 474 204 424 220 372 236 424 272 474 312 520H440C378 446 326 366 286 296 268 264 248 228 220 224Z"/><path class="shade" d="M220 224C248 228 268 264 286 296 326 366 378 446 440 520H376C318 446 262 340 220 224Z"/><path class="deck" d="M86 192H354M177 192C177 232 171 262 156 290M263 192C263 232 269 262 284 290"/>
+<g class="l"><path class="one" d="M104 76a13 13 0 0 1 26 0v12q0 10 10 10h22q10 0 10-10V76a13 13 0 0 1 26 0v66q0 36-36 36h-22q-36 0-36-36Z"/><rect class="skin" x="126" y="112" width="50" height="40" rx="18"/><ellipse class="face" cx="141" cy="132" rx="4" ry="6.5"/><ellipse class="face" cx="161" cy="132" rx="4" ry="6.5"/></g>
+<g class="r"><path class="two" d="M242 76a13 13 0 0 1 26 0v12q0 10 10 10h22q10 0 10-10V76a13 13 0 0 1 26 0v66q0 36-36 36h-22q-36 0-36-36Z"/><rect class="skin" x="264" y="112" width="50" height="40" rx="18"/><ellipse class="face" cx="279" cy="132" rx="4" ry="6.5"/><ellipse class="face" cx="299" cy="132" rx="4" ry="6.5"/></g></svg></button>
+</div>
+<svg class="front" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path class="near" d="M0 46q200-52 470-14t470-6q260-34 500 24v70H0Z"/></svg>
+</header>
+
+<main>
+<style>
+.featured{background:var(--meadow);padding-block:clamp(28px,4vw,52px) clamp(48px,7vw,88px)}
+.featured h2+p{margin-top:10px;max-width:38em}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,64px) clamp(24px,3.4vw,44px);margin-top:32px}
+.shot{display:block;border-radius:10px;overflow:hidden;border:1px solid light-dark(#b9c97a,#35543f)}
+.say{margin-top:18px}.say h3{font-size:clamp(25px,2.6vw,31px)}.say>p{margin-top:8px}
+dl{margin-top:16px;border-top:2px solid var(--ink)}dl div{display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid light-dark(#b9c97a,#35543f)}dt{font-weight:700}
+.say .dates{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:6px;font-size:15px;color:light-dark(#44592f,#a9bcb0);font-variant-numeric:tabular-nums}.keys{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:14px;font-weight:700}
+.say .go{margin-top:14px}
+.feat:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,3.4vw,44px);align-items:center}.feat:first-child .say{margin-top:0}
+@media(max-width:860px){.feat:first-child{display:block}.feat:first-child .say{margin-top:18px}}
+@media(max-width:700px){.feats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="featured" id="featured"><div class="wrap"><h2>대표작</h2><p>왜 만들었고 어떻게 즐기는지 소개합니다.</p>
+<div class="feats">
+<article class="feat">
+<a class="shot" href="https://bbyut.com/CoLivingSimulator/" tabindex="-1" aria-hidden="true"><img src="img/CoLivingSimulator-large.webp" width="1080" height="720" alt="" ></a>
+<div class="say"><h3>아파트 시뮬레이터</h3><p class="dates"><span>공개 <time datetime="2025-12-13">2025.12.13</time></span><span>업데이트 <time datetime="2026-07-10">2026.07.10</time></span></p>
+<dl><div><dt>개발 배경</dt><dd>친구모아 시리즈에서 영감을 받았습니다. 내 캐릭터나 친구들이 한 아파트에서 지내는 모습을 구경할 수 있게 만들었고, 이후 계절과 날씨, 반려동물, 소문을 더했습니다.</dd></div><div><dt>즐기는 법</dt><dd>이름과 MBTI를 넣고 ‘다음날 진행’을 누르세요. 호감도와 MBTI 궁합에 따라 고백하거나 다투기도 합니다.</dd></div></dl>
+<ul class="keys" aria-label="키워드"><li>#관찰</li><li>#MBTI</li><li>#관계도</li></ul>
+<p class="go"><a class="btn" href="https://bbyut.com/CoLivingSimulator/" aria-label="아파트 시뮬레이터 실행하기">실행하기</a><a href="https://apt-sim.com/">apt-sim.com</a><a href="https://github.com/bbyut/CoLivingSimulator" aria-label="아파트 시뮬레이터 소스 코드">소스 코드</a></p></div>
+</article>
+<article class="feat">
+<a class="shot" href="https://bbyut.com/Typewriter-apng/" tabindex="-1" aria-hidden="true"><img src="img/Typewriter-apng-large.webp" width="1080" height="720" alt="" loading="lazy"></a>
+<div class="say"><h3>텍스트 애니메이션 생성기</h3><p class="dates"><span>공개 <time datetime="2026-04-10">2026.04.10</time></span><span>업데이트 <time datetime="2026-08-21">2026.08.21</time></span></p>
+<dl><div><dt>개발 배경</dt><dd>타자기, 글리치, 엔딩 크레딧, 노래방 자막처럼 움직이는 글자를 이미지 한 장에 담을 수 있게 만든 도구입니다.</dd></div><div><dt>즐기는 법</dt><dd>효과를 고르고 문구와 글꼴을 정하세요. 미리보기로 움직임을 확인한 뒤 APNG, GIF, WebP로 저장합니다.</dd></div></dl>
+<ul class="keys" aria-label="키워드"><li>#타자기</li><li>#글리치</li><li>#움직이는글자</li></ul>
+<p class="go"><a class="btn" href="https://bbyut.com/Typewriter-apng/" aria-label="텍스트 애니메이션 생성기 실행하기">실행하기</a><a href="https://github.com/bbyut/Typewriter-apng" aria-label="텍스트 애니메이션 생성기 소스 코드">소스 코드</a></p></div>
+</article>
+<article class="feat">
+<a class="shot" href="https://bbyut.com/VocaStack/" tabindex="-1" aria-hidden="true"><img src="img/VocaStack-large.webp" width="1080" height="720" alt="" loading="lazy"></a>
+<div class="say"><h3>VOCA STACK</h3><p class="dates"><span>공개 <time datetime="2025-12-29">2025.12.29</time></span><span>업데이트 <time datetime="2025-12-29">2025.12.29</time></span></p>
+<dl><div><dt>개발 배경</dt><dd>타자 연습을 하듯 단어를 외울 수 있게 만들었습니다. 휴대폰에서 쓰기 좋은 버전도 따로 있습니다.</dd></div><div><dt>즐기는 법</dt><dd>단어가 천장에 닿기 전에 입력해 지우세요.</dd></div></dl>
+<ul class="keys" aria-label="키워드"><li>#단어암기</li><li>#타자게임</li><li>#내단어장</li></ul>
+<p class="go"><a class="btn" href="https://bbyut.com/VocaStack/" aria-label="VOCA STACK 실행하기">실행하기</a><a href="https://bbyut.com/VocaStackM/">모바일 버전</a><a href="https://github.com/bbyut/VocaStack" aria-label="VOCA STACK 소스 코드">소스 코드</a></p></div>
+</article>
+<article class="feat">
+<a class="shot" href="https://bbyut.com/collage-letter/" tabindex="-1" aria-hidden="true"><img src="img/collage-letter-large.webp" width="1080" height="720" alt="" loading="lazy"></a>
+<div class="say"><h3>익명 콜라주 편지 생성기</h3><p class="dates"><span>공개 <time datetime="2026-08-05">2026.08.05</time></span><span>업데이트 <time datetime="2026-08-05">2026.08.05</time></span></p>
+<dl><div><dt>개발 배경</dt><dd>잡지 글자를 오려 붙인 듯한 익명 편지를 손쉽게 만들 수 있는 도구입니다.</dd></div><div><dt>즐기는 법</dt><dd>보낼 문구를 쓰고 ‘편지 생성’을 누르세요. 색과 글꼴을 골라 이미지로 저장하거나 Roll20 채팅용으로 복사할 수 있습니다.</dd></div></dl>
+<ul class="keys" aria-label="키워드"><li>#콜라주</li><li>#예고장</li><li>#Roll20</li></ul>
+<p class="go"><a class="btn" href="https://bbyut.com/collage-letter/" aria-label="익명 콜라주 편지 생성기 실행하기">실행하기</a><a href="https://github.com/bbyut/collage-letter" aria-label="익명 콜라주 편지 생성기 소스 코드">소스 코드</a></p></div>
+</article>
+<article class="feat">
+<a class="shot" href="https://bbyut.com/acrylic-goods/" tabindex="-1" aria-hidden="true"><img src="img/acrylic-goods-large.webp" width="1080" height="720" alt="" loading="lazy"></a>
+<div class="say"><h3>사이버 아크릴 굿즈 공방</h3><p class="dates"><span>공개 <time datetime="2026-06-01">2026.06.01</time></span><span>업데이트 <time datetime="2026-06-01">2026.06.01</time></span></p>
+<dl><div><dt>개발 배경</dt><dd>내 그림이 아크릴 굿즈가 되면 어떤 모습일지 웹에서 미리 돌려 볼 수 있게 만든 3D 공방입니다.</dd></div><div><dt>즐기는 법</dt><dd>스탠드, 쉐이커, 디오라마 중 하나를 고르고 그림을 올리세요. 쉐이커는 화면을 빠르게 드래그하면 파츠가 쏟아집니다.</dd></div></dl>
+<ul class="keys" aria-label="키워드"><li>#아크릴굿즈</li><li>#3D</li><li>#쉐이커</li></ul>
+<p class="go"><a class="btn" href="https://bbyut.com/acrylic-goods/" aria-label="사이버 아크릴 굿즈 공방 실행하기">실행하기</a><a href="https://github.com/bbyut/acrylic-goods" aria-label="사이버 아크릴 굿즈 공방 소스 코드">소스 코드</a></p></div>
+</article>
+<article class="feat">
+<a class="shot" href="https://city-walker.bbyut.com/" tabindex="-1" aria-hidden="true"><img src="img/city-walker-large.webp" width="1080" height="720" alt="" loading="lazy"></a>
+<div class="say"><h3>CITY WALKER</h3><p class="dates"><span>공개 <time datetime="2026-11-09">2026.11.09</time></span><span>업데이트 <time datetime="2027-01-01">2027.01.01</time></span></p>
+<dl><div><dt>개발 배경</dt><dd>생존자들의 손으로 만들어가는 서울 지하철 배경 좀비 아포칼립스 삼파전 군상극입니다.</dd></div><div><dt>즐기는 법</dt><dd>나만의 캐릭터를 만들고 노선도를 따라 탐험하며 내 진영의 승리를 쟁취하세요.</dd></div></dl>
+<ul class="keys" aria-label="키워드"><li>#아포칼립스</li><li>#대립</li><li>#RP</li></ul>
+<p class="go"><a class="btn" href="https://city-walker.bbyut.com/" aria-label="CITY WALKER 실행하기">실행하기</a></p></div>
+</article>
+</div></div></section>
+
+<style>
+.works{min-height:100vh;padding-block:clamp(44px,6vw,76px) clamp(48px,7vw,96px)}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);margin-top:20px}
+.bar .wrap{display:grid;grid-template-columns:minmax(190px,220px) minmax(0,1fr);gap:12px;align-items:center;padding-block:12px}
+.find{position:relative}.find input{width:100%;height:46px;padding:0 44px 0 14px;border:1.5px solid var(--ink);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit}.find input::placeholder{color:var(--mute);opacity:1}.find input::-webkit-search-cancel-button{display:none}
+.find button{position:absolute;right:1px;top:1px;width:44px;height:44px;border:0;background:none;color:inherit;font-size:22px;cursor:pointer}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 28px 4px 4px;margin:-4px;mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;text-decoration:none;font-weight:600;white-space:nowrap}.chip b{font-weight:500;color:var(--mute);font-variant-numeric:tabular-nums}.chip:hover{background:var(--meadow)}.chip[aria-current]{background:var(--btn);color:var(--btnink)}.chip[aria-current] b{color:inherit}
+.status{margin-top:20px;color:var(--mute)}.none{padding:56px 0;text-align:center}.none h3{font-size:28px}.none p{margin:8px 0 20px}.none button{border:0;font:inherit;font-weight:650;cursor:pointer}
+.group{padding-top:34px}.group header{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}.group h3{font-size:clamp(25px,2.6vw,31px)}.group header p{color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,262px),1fr));gap:30px 22px;margin-top:16px}
+.card{position:relative;display:flex;flex-direction:column}.pic{aspect-ratio:3/2;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--sky)}.pic img{height:100%;object-fit:cover}
+.plate{display:grid;place-items:center;height:100%;font:400 27px "Do Hyeon","Pretendard Variable",sans-serif}
+.card h4{margin-top:12px;font-size:17px;line-height:1.35;font-weight:700}.card h4 a{text-decoration:none}.card h4 a::after{content:"";position:absolute;inset:0;border-radius:10px}.card:hover h4 a{text-decoration:underline}.card:hover .pic{border-color:var(--ink)}
+.card h4 a:focus-visible{outline:none}.card h4 a:focus-visible::after{outline:3px solid var(--coral);outline-offset:4px}
+.card>p{margin-top:4px;font-size:15px;line-height:1.55}.card .meta{display:flex;justify-content:space-between;align-items:end;margin-top:auto;padding-top:8px;line-height:1.5;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}.meta a{position:relative;z-index:1;display:inline-flex;align-items:center;min-height:44px;margin-block:-6px}.meta .dates span{display:block}
+[hidden]{display:none!important}
+@media(min-width:861px){.chip{padding-inline:12px}}
+@media(max-width:860px){.bar .wrap{grid-template-columns:minmax(0,1fr);gap:8px;padding-block:10px 8px}}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr);gap:0;margin-top:10px}.card{display:grid;grid-template-columns:116px minmax(0,1fr);column-gap:14px;grid-template-rows:auto auto 1fr;padding:14px 0;border-bottom:1px solid var(--line)}.pic{grid-row:1/4;align-self:start}.card h4{margin-top:0}.plate{font-size:17px}.card .meta{margin:0;padding:0}}
+</style>
+<section class="works" id="works" aria-labelledby="works-h"><div class="wrap"><h2 id="works-h">전체 작품</h2></div>
+<div class="bar"><div class="wrap"><div class="find" id="find" hidden><label class="vh" for="q">작품 검색</label><input id="q" type="search" placeholder="이름, 쓰임새, 초성" autocomplete="off" enterkeyhint="search"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button></div>
+<nav class="chips" id="chips" aria-label="작품 분류"><a class="chip" href="#works" data-g="" aria-current="true">전체 <b>56</b></a><a class="chip" href="#sim" data-g="sim">시뮬레이터 <b>13</b></a><a class="chip" href="#play" data-g="play">게임과 놀이 <b>10</b></a><a class="chip" href="#character" data-g="character">캐릭터 정리 <b>7</b></a><a class="chip" href="#motion" data-g="motion">움직이는 이미지 <b>11</b></a><a class="chip" href="#make" data-g="make">그림과 굿즈 <b>4</b></a><a class="chip" href="#text" data-g="text">TRPG와 글 <b>7</b></a><a class="chip" href="#etc" data-g="etc">생활과 기타 <b>4</b></a></nav></div></div>
+<div class="wrap"><p class="status vh" id="status" role="status"></p>
+<div class="none" id="none" hidden><h3>찾는 작품이 없습니다</h3><p>다른 낱말로 찾거나 전체 목록을 살펴보세요.</p><button class="btn" id="reset" type="button">전체 작품 보기</button></div>
+<div id="groups">
+<section class="group" id="sim" aria-labelledby="sim-h"><header><h3 id="sim-h">시뮬레이터</h3><p>이름을 넣고 지켜봅니다. 누가 누구와 친해질지는 매번 다릅니다.</p></header>
+<ul class="cards"><li class="card" data-k="아파트 시뮬레이터 입주민 최대 30명의 하루와 관계 변화를 지켜봅니다. MBTI 연애 관계도 친구모아 CoLivingSimulator  관찰 MBTI 관계도"><div class="pic"><img src="img/CoLivingSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/CoLivingSimulator/">아파트 시뮬레이터</a></h4><p>입주민 최대 30명의 하루와 관계 변화를 지켜봅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2025-12-13">2025.12.13</time></span><span>업데이트 <time datetime="2026-07-10">2026.07.10</time></span></span><a href="https://github.com/bbyut/CoLivingSimulator" aria-label="아파트 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="난투 시뮬레이터 체력, 힘, 민첩, 행운을 나눠 준 30명까지 한꺼번에 겨룹니다. 전투 배틀 BrawlSimulator "><div class="pic"><img src="img/BrawlSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/BrawlSimulator/">난투 시뮬레이터</a></h4><p>체력, 힘, 민첩, 행운을 나눠 준 30명까지 한꺼번에 겨룹니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-03-21">2026.03.21</time></span><span>업데이트 <time datetime="2026-03-21">2026.03.21</time></span></span><a href="https://github.com/bbyut/BrawlSimulator" aria-label="난투 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="야구 시뮬레이터 선수 능력치와 타순을 정하고 경기를 1구씩 중계합니다. 스포츠 선수 BaseballSimulator "><div class="pic"><img src="img/BaseballSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/BaseballSimulator/">야구 시뮬레이터</a></h4><p>선수 능력치와 타순을 정하고 경기를 1구씩 중계합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-03-10">2026.03.10</time></span><span>업데이트 <time datetime="2026-03-10">2026.03.10</time></span></span><a href="https://github.com/bbyut/BaseballSimulator" aria-label="야구 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="설날 시뮬레이터 거실, 부엌, 마당에 모인 인물들의 설 풍경을 관찰합니다. 명절 가족 SeollalSimulator "><div class="pic"><img src="img/SeollalSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/SeollalSimulator/">설날 시뮬레이터</a></h4><p>거실, 부엌, 마당에 모인 인물들의 설 풍경을 관찰합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-02-15">2026.02.15</time></span><span>업데이트 <time datetime="2026-02-15">2026.02.15</time></span></span><a href="https://github.com/bbyut/SeollalSimulator" aria-label="설날 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="포장마차 시뮬레이터 단골을 등록하고 하루 영업의 자리, 대화, 매출을 봅니다. 가게 손님 PochaSimulator "><div class="pic"><img src="img/PochaSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/PochaSimulator/">포장마차 시뮬레이터</a></h4><p>단골을 등록하고 하루 영업의 자리, 대화, 매출을 봅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-02-04">2026.02.04</time></span><span>업데이트 <time datetime="2026-02-04">2026.02.04</time></span></span><a href="https://github.com/bbyut/PochaSimulator" aria-label="포장마차 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="오피스 시뮬레이터 여러 회사에 사원을 채용하고 친밀도 변화를 봅니다. 회사 직장 MBTI OfficeSimulator "><div class="pic"><img src="img/OfficeSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/OfficeSimulator/">오피스 시뮬레이터</a></h4><p>여러 회사에 사원을 채용하고 친밀도 변화를 봅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-01-14">2026.01.14</time></span><span>업데이트 <time datetime="2026-01-14">2026.01.14</time></span></span><a href="https://github.com/bbyut/OfficeSimulator" aria-label="오피스 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="요리 시뮬레이터 장보기부터 완성까지 지켜보고 영수증으로 마무리합니다. 음식 셰프 Cooking CookingSimulator "><div class="pic"><img src="img/CookingSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/CookingSimulator/">요리 시뮬레이터</a></h4><p>장보기부터 완성까지 지켜보고 영수증으로 마무리합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-01-05">2026.01.05</time></span><span>업데이트 <time datetime="2026-01-10">2026.01.10</time></span></span><a href="https://github.com/bbyut/CookingSimulator" aria-label="요리 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="학원물 시뮬레이터 학생들의 학교생활과 관계를 날짜별로 기록합니다. 학교 MBTI 관계도 SchoolSimulator "><div class="pic"><img src="img/SchoolSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/SchoolSimulator/">학원물 시뮬레이터</a></h4><p>학생들의 학교생활과 관계를 날짜별로 기록합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-01-03">2026.01.03</time></span><span>업데이트 <time datetime="2026-01-03">2026.01.03</time></span></span><a href="https://github.com/bbyut/SchoolSimulator" aria-label="학원물 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="마피아 게임 시뮬레이터 의심과 투표가 오가는 마피아 게임을 관전합니다. 추리 경찰 의사 MafiaGameSimulator "><div class="pic"><img src="img/MafiaGameSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/MafiaGameSimulator/">마피아 게임 시뮬레이터</a></h4><p>의심과 투표가 오가는 마피아 게임을 관전합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2025-12-25">2025.12.25</time></span><span>업데이트 <time datetime="2025-12-25">2025.12.25</time></span></span><a href="https://github.com/bbyut/MafiaGameSimulator" aria-label="마피아 게임 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="무인도 생존 시뮬레이터 80Days 80일 안에 뗏목을 완성해 섬에서 탈출해야 합니다. 서바이벌 아이템 도감 DesertedIslandSimulator "><div class="pic"><img src="img/DesertedIslandSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/DesertedIslandSimulator/">무인도 생존 시뮬레이터 80Days</a></h4><p>80일 안에 뗏목을 완성해 섬에서 탈출해야 합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2025-12-22">2025.12.22</time></span><span>업데이트 <time datetime="2025-12-22">2025.12.22</time></span></span><a href="https://github.com/bbyut/DesertedIslandSimulator" aria-label="무인도 생존 시뮬레이터 80Days 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="연애 프로그램 시뮬레이터 참가자 14명까지 출연하는 연애 프로그램을 진행합니다. 데이팅 커플 관계도 DatingShowSimulator "><div class="pic"><img src="img/DatingShowSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/DatingShowSimulator/">연애 프로그램 시뮬레이터</a></h4><p>참가자 14명까지 출연하는 연애 프로그램을 진행합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2025-12-15">2025.12.15</time></span><span>업데이트 <time datetime="2025-12-19">2025.12.19</time></span></span><a href="https://github.com/bbyut/DatingShowSimulator" aria-label="연애 프로그램 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="뷔페 시뮬레이터 누가 몇 접시를 먹는지 지켜보고 결과 보고서를 받습니다. 음식 먹방 Buffet BuffetSimulator "><div class="pic"><img src="img/BuffetSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/BuffetSimulator/">뷔페 시뮬레이터</a></h4><p>누가 몇 접시를 먹는지 지켜보고 결과 보고서를 받습니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2025-12-19">2025.12.19</time></span><span>업데이트 <time datetime="2025-12-19">2025.12.19</time></span></span><a href="https://github.com/bbyut/BuffetSimulator" aria-label="뷔페 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="노래방 시뮬레이터 노래를 예약하면 점수를 매기고 순위를 냅니다. 음악 노래 Karaoke KaraokeSimulator "><div class="pic"><img src="img/KaraokeSimulator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/KaraokeSimulator/">노래방 시뮬레이터</a></h4><p>노래를 예약하면 점수를 매기고 순위를 냅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2025-12-16">2025.12.16</time></span><span>업데이트 <time datetime="2025-12-16">2025.12.16</time></span></span><a href="https://github.com/bbyut/KaraokeSimulator" aria-label="노래방 시뮬레이터 소스 코드">소스 코드</a></p></li></ul></section>
+<section class="group" id="play" aria-labelledby="play-h"><header><h3 id="play-h">게임과 놀이</h3><p>직접 치고, 섞고, 고르고, 긁습니다.</p></header>
+<ul class="cards"><li class="card" data-k="CITY WALKER 서울 지하철을 무대로 세 진영이 맞서는 좀비 아포칼립스 군상극입니다. 시티워커 시티 워커 백록 해치 삼족오 노선도 생존 온라인 city-walker  아포칼립스 대립 RP"><div class="pic"><img src="img/city-walker.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://city-walker.bbyut.com/">CITY WALKER</a></h4><p>서울 지하철을 무대로 세 진영이 맞서는 좀비 아포칼립스 군상극입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-11-09">2026.11.09</time></span><span>업데이트 <time datetime="2027-01-01">2027.01.01</time></span></span></p></li>
+<li class="card" data-k="Would You Rank 다음 캐릭터를 모르는 채 순위를 확정하는 블라인드 순위표입니다. 랭킹 순위 캐릭터 우드유랭크 would-you-rank "><div class="pic"><img src="img/would-you-rank.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/would-you-rank/">Would You Rank</a></h4><p>다음 캐릭터를 모르는 채 순위를 확정하는 블라인드 순위표입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-09-18">2026.09.18</time></span><span>업데이트 <time datetime="2026-09-18">2026.09.18</time></span></span><a href="https://github.com/bbyut/would-you-rank" aria-label="Would You Rank 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="비트스펠 박자 도구 주문별 박자를 듣고 따라 누르며 연습합니다. 비공식 팬 도구입니다. 리듬천국 리듬 게임 연습 Beatspell "><div class="pic"><img src="img/Beatspell.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/Beatspell/">비트스펠 박자 도구</a></h4><p>주문별 박자를 듣고 따라 누르며 연습합니다. 비공식 팬 도구입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-07-12">2026.07.12</time></span><span>업데이트 <time datetime="2026-07-12">2026.07.12</time></span></span><a href="https://github.com/bbyut/Beatspell" aria-label="비트스펠 박자 도구 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="크로스워드 생성기 좋아하는 글에서 단어를 뽑아 십자말풀이를 만듭니다. 퍼즐 단어 텍스트 text2crossword "><div class="pic"><img src="img/text2crossword.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/text2crossword/">크로스워드 생성기</a></h4><p>좋아하는 글에서 단어를 뽑아 십자말풀이를 만듭니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-06-13">2026.06.13</time></span><span>업데이트 <time datetime="2026-06-14">2026.06.14</time></span></span><a href="https://github.com/bbyut/text2crossword" aria-label="크로스워드 생성기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="스크래치 복권 메이커 긁어서 확인하는 복권을 만들고 코드로 내보냅니다. 이벤트 뽑기 Scratchcard "><div class="pic"><img src="img/Scratchcard.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/Scratchcard/">스크래치 복권 메이커</a></h4><p>긁어서 확인하는 복권을 만들고 코드로 내보냅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-05-25">2026.05.25</time></span><span>업데이트 <time datetime="2026-05-25">2026.05.25</time></span></span><a href="https://github.com/bbyut/Scratchcard" aria-label="스크래치 복권 메이커 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="친구모아 맵 에디터 섬 지도를 그리거나 자동으로 만들고 3D로 봅니다. 비공식 팬 도구입니다. 지도 레벨 디자인 닌텐도 TomodachiMapEditor "><div class="pic"><img src="img/TomodachiMapEditor.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/TomodachiMapEditor/">친구모아 맵 에디터</a></h4><p>섬 지도를 그리거나 자동으로 만들고 3D로 봅니다. 비공식 팬 도구입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-04-28">2026.04.28</time></span><span>업데이트 <time datetime="2026-05-03">2026.05.03</time></span></span><a href="https://github.com/bbyut/TomodachiMapEditor" aria-label="친구모아 맵 에디터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="서사 연금술 시뮬레이터 사건과 감정 키워드를 섞어 두 사람의 서사를 찾아냅니다. 조합 관계성 이야기 연금술 Narratichemy "><div class="pic"><img src="img/Narratichemy.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/Narratichemy/">서사 연금술 시뮬레이터</a></h4><p>사건과 감정 키워드를 섞어 두 사람의 서사를 찾아냅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-04-09">2026.04.09</time></span><span>업데이트 <time datetime="2026-04-09">2026.04.09</time></span></span><a href="https://github.com/bbyut/Narratichemy" aria-label="서사 연금술 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="Textlody 입력한 글자를 음으로 바꿔 멜로디로 연주합니다. 음악 텍스트 작곡 텍슬로디 Textlody "><div class="pic"><img src="img/Textlody.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/Textlody/">Textlody</a></h4><p>입력한 글자를 음으로 바꿔 멜로디로 연주합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-03-29">2026.03.29</time></span><span>업데이트 <time datetime="2026-04-05">2026.04.05</time></span></span><a href="https://github.com/bbyut/Textlody" aria-label="Textlody 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="VOCA STACK 모바일 휴대폰과 가로 화면에 맞춘 단어 타자 게임입니다. 영어 단어 타자 공부 보카 VocaStackM "><div class="pic"><img src="img/VocaStackM.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/VocaStackM/">VOCA STACK 모바일</a></h4><p>휴대폰과 가로 화면에 맞춘 단어 타자 게임입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-01-06">2026.01.06</time></span><span>업데이트 <time datetime="2026-01-06">2026.01.06</time></span></span><a href="https://github.com/bbyut/VocaStackM" aria-label="VOCA STACK 모바일 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="VOCA STACK 단어가 천장까지 쌓이기 전에 타자로 지우는 암기 게임입니다. 영어 단어 타자 공부 보카 VocaStack  단어암기 타자게임 내단어장"><div class="pic"><img src="img/VocaStack.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/VocaStack/">VOCA STACK</a></h4><p>단어가 천장까지 쌓이기 전에 타자로 지우는 암기 게임입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2025-12-29">2025.12.29</time></span><span>업데이트 <time datetime="2025-12-29">2025.12.29</time></span></span><a href="https://github.com/bbyut/VocaStack" aria-label="VOCA STACK 소스 코드">소스 코드</a></p></li></ul></section>
+<section class="group" id="character" aria-labelledby="character-h"><header><h3 id="character-h">캐릭터 정리</h3><p>성격, 관계, 표정과 하루 일과를 그림 한 장으로 정리합니다.</p></header>
+<ul class="cards"><li class="card" data-k="표정 메이커 눈, 눈썹, 입을 조합해 표정 모음 이미지를 만듭니다. 얼굴 감정 emotion-maker "><div class="pic"><img src="img/emotion-maker.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/emotion-maker/">표정 메이커</a></h4><p>눈, 눈썹, 입을 조합해 표정 모음 이미지를 만듭니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-07-22">2026.07.22</time></span><span>업데이트 <time datetime="2026-07-22">2026.07.22</time></span></span><a href="https://github.com/bbyut/emotion-maker" aria-label="표정 메이커 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="루틴 메이커 캐릭터의 일주일 활동과 장소를 시간표로 채웁니다. 일과 시간표 routine-maker "><div class="pic"><img src="img/routine-maker.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/routine-maker/">루틴 메이커</a></h4><p>캐릭터의 일주일 활동과 장소를 시간표로 채웁니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-06-28">2026.06.28</time></span><span>업데이트 <time datetime="2026-06-28">2026.06.28</time></span></span><a href="https://github.com/bbyut/routine-maker" aria-label="루틴 메이커 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="캐릭터 컬파 막대 메이커 캐릭터의 대표색을 막대 팔레트로 정리합니다. 색상 컬러 팔레트 스포이드 CharColorPalette "><div class="pic"><img src="img/CharColorPalette.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/CharColorPalette/">캐릭터 컬파 막대 메이커</a></h4><p>캐릭터의 대표색을 막대 팔레트로 정리합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-06-08">2026.06.08</time></span><span>업데이트 <time datetime="2026-06-08">2026.06.08</time></span></span><a href="https://github.com/bbyut/CharColorPalette" aria-label="캐릭터 컬파 막대 메이커 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="캐릭터 시너지 시뮬레이터 성격 키워드로 캐릭터를 만들고 여럿의 궁합을 분석합니다. 관계 케미 성격 char-synergy-sim "><div class="pic"><img src="img/char-synergy-sim.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/char-synergy-sim/">캐릭터 시너지 시뮬레이터</a></h4><p>성격 키워드로 캐릭터를 만들고 여럿의 궁합을 분석합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-03-19">2026.03.19</time></span><span>업데이트 <time datetime="2026-03-22">2026.03.22</time></span></span><a href="https://github.com/bbyut/char-synergy-sim" aria-label="캐릭터 시너지 시뮬레이터 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="성향 사분면 생성기 두 축 위에 캐릭터를 놓아 성향을 비교합니다. 표 차트 궁합 char-quadrant "><div class="pic"><img src="img/char-quadrant.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/char-quadrant/">성향 사분면 생성기</a></h4><p>두 축 위에 캐릭터를 놓아 성향을 비교합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-01-27">2026.01.27</time></span><span>업데이트 <time datetime="2026-01-28">2026.01.28</time></span></span><a href="https://github.com/bbyut/char-quadrant" aria-label="성향 사분면 생성기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="관상 CP표 생성기 인물 사진을 놓고 관계를 선으로 잇습니다. 관계도 커플링 visual-coupling-map "><div class="pic"><img src="img/visual-coupling-map.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/visual-coupling-map/">관상 CP표 생성기</a></h4><p>인물 사진을 놓고 관계를 선으로 잇습니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-01-22">2026.01.22</time></span><span>업데이트 <time datetime="2026-01-22">2026.01.22</time></span></span><a href="https://github.com/bbyut/visual-coupling-map" aria-label="관상 CP표 생성기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="문답형 체크리스트 생성기 두 캐릭터가 함께 답하는 문답표를 이미지로 만듭니다. 질문 관계 ChecklistMaker "><div class="pic"><img src="img/ChecklistMaker.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/ChecklistMaker/">문답형 체크리스트 생성기</a></h4><p>두 캐릭터가 함께 답하는 문답표를 이미지로 만듭니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-01-04">2026.01.04</time></span><span>업데이트 <time datetime="2026-01-04">2026.01.04</time></span></span><a href="https://github.com/bbyut/ChecklistMaker" aria-label="문답형 체크리스트 생성기 소스 코드">소스 코드</a></p></li></ul></section>
+<section class="group" id="motion" aria-labelledby="motion-h"><header><h3 id="motion-h">움직이는 이미지</h3><p>글자와 그림에 움직임을 붙여 이미지 파일로 저장합니다.</p></header>
+<ul class="cards"><li class="card" data-k="캐릭터 선택창 편집기 내 캐릭터로 격투 게임 같은 선택 화면을 만듭니다. Character Select 게임 UI select-your-chara "><div class="pic"><img src="img/select-your-chara.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/select-your-chara/">캐릭터 선택창 편집기</a></h4><p>내 캐릭터로 격투 게임 같은 선택 화면을 만듭니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-09-16">2026.09.16</time></span><span>업데이트 <time datetime="2026-09-16">2026.09.16</time></span></span><a href="https://github.com/bbyut/select-your-chara" aria-label="캐릭터 선택창 편집기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="움직이는 말풍선 메이커 미리보기 말풍선, 알림창, 자막 프리셋 25종의 움직임을 미리 봅니다. 방송 자막 팝업 TextBubbleMaker-preview "><div class="pic"><img src="img/TextBubbleMaker-preview.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/TextBubbleMaker-preview/">움직이는 말풍선 메이커 미리보기</a></h4><p>말풍선, 알림창, 자막 프리셋 25종의 움직임을 미리 봅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-09-04">2026.09.04</time></span><span>업데이트 <time datetime="2026-09-04">2026.09.04</time></span></span><a href="https://github.com/bbyut/TextBubbleMaker-preview" aria-label="움직이는 말풍선 메이커 미리보기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="로딩 메이커 캐릭터가 따라 움직이는 로딩 화면을 만듭니다. 진행 바 게임 UI loading-maker "><div class="pic"><img src="img/loading-maker.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/loading-maker/">로딩 메이커</a></h4><p>캐릭터가 따라 움직이는 로딩 화면을 만듭니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-09-03">2026.09.03</time></span><span>업데이트 <time datetime="2026-09-04">2026.09.04</time></span></span><a href="https://github.com/bbyut/loading-maker" aria-label="로딩 메이커 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="마법진 메이커 대칭 도형과 룬 문자로 마법진을 그리고 움직입니다. Magic circle 룬 사인 모션 이펙트 magic-circle-maker "><div class="pic"><img src="img/magic-circle-maker.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/magic-circle-maker/">마법진 메이커</a></h4><p>대칭 도형과 룬 문자로 마법진을 그리고 움직입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-08-28">2026.08.28</time></span><span>업데이트 <time datetime="2026-08-28">2026.08.28</time></span></span><a href="https://github.com/bbyut/magic-circle-maker" aria-label="마법진 메이커 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="팔랑팔랑 스튜디오 레이어 그림에 관절을 달아 종이 인형처럼 움직입니다. 애니메이션 관절 종이 공예 paper-doll-studio "><div class="pic"><img src="img/paper-doll-studio.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/paper-doll-studio/">팔랑팔랑 스튜디오</a></h4><p>레이어 그림에 관절을 달아 종이 인형처럼 움직입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-08-21">2026.08.21</time></span><span>업데이트 <time datetime="2026-08-21">2026.08.21</time></span></span><a href="https://github.com/bbyut/paper-doll-studio" aria-label="팔랑팔랑 스튜디오 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="텍스트 애니메이션 생성기 타자기, 글리치, 엔딩 크레딧, 노래방 효과를 글자에 입힙니다. 타이포 자막 Typewriter-apng  타자기 글리치 움직이는글자"><div class="pic"><img src="img/Typewriter-apng.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/Typewriter-apng/">텍스트 애니메이션 생성기</a></h4><p>타자기, 글리치, 엔딩 크레딧, 노래방 효과를 글자에 입힙니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-04-10">2026.04.10</time></span><span>업데이트 <time datetime="2026-08-21">2026.08.21</time></span></span><a href="https://github.com/bbyut/Typewriter-apng" aria-label="텍스트 애니메이션 생성기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="동영상 이미지 변환기 동영상에서 필요한 구간만 APNG, WebP, GIF로 바꿉니다. 움짤 변환 video-to-pic "><div class="pic"><img src="img/video-to-pic.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/video-to-pic/">동영상 이미지 변환기</a></h4><p>동영상에서 필요한 구간만 APNG, WebP, GIF로 바꿉니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-08-20">2026.08.20</time></span><span>업데이트 <time datetime="2026-08-20">2026.08.20</time></span></span><a href="https://github.com/bbyut/video-to-pic" aria-label="동영상 이미지 변환기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="스노우볼 메이커 내 그림이 든 3D 스노우볼에 눈을 내립니다. 굿즈 입체 겨울 snowglobe "><div class="pic"><img src="img/snowglobe.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/snowglobe/">스노우볼 메이커</a></h4><p>내 그림이 든 3D 스노우볼에 눈을 내립니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-07-16">2026.07.16</time></span><span>업데이트 <time datetime="2026-07-17">2026.07.17</time></span></span><a href="https://github.com/bbyut/snowglobe" aria-label="스노우볼 메이커 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="모션 갤러리 TRPG 주사위 컷인과 글자 모션 샘플을 골라 봅니다. 컷인 키네틱 타이포그래피 Motion-Preview "><div class="pic"><img src="img/Motion-Preview.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/Motion-Preview/">모션 갤러리</a></h4><p>TRPG 주사위 컷인과 글자 모션 샘플을 골라 봅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-05-13">2026.05.13</time></span><span>업데이트 <time datetime="2026-05-15">2026.05.15</time></span></span><a href="https://github.com/bbyut/Motion-Preview" aria-label="모션 갤러리 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="GIF 이어붙이기 GIF 여러 개의 프레임을 맞춰 한 장으로 합칩니다. 움짤 합치기 GIF-Combiner "><div class="pic"><img src="img/GIF-Combiner.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/GIF-Combiner/">GIF 이어붙이기</a></h4><p>GIF 여러 개의 프레임을 맞춰 한 장으로 합칩니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-05-14">2026.05.14</time></span><span>업데이트 <time datetime="2026-05-14">2026.05.14</time></span></span><a href="https://github.com/bbyut/GIF-Combiner" aria-label="GIF 이어붙이기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="7-Segment 디지털 시계 메이커 빛나는 디지털 숫자로 카운트다운 이미지를 만듭니다. 타이머 시계 네온 7-Segment "><div class="pic"><img src="img/7-Segment.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/7-Segment/">7-Segment 디지털 시계 메이커</a></h4><p>빛나는 디지털 숫자로 카운트다운 이미지를 만듭니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-04-23">2026.04.23</time></span><span>업데이트 <time datetime="2026-04-23">2026.04.23</time></span></span><a href="https://github.com/bbyut/7-Segment" aria-label="7-Segment 디지털 시계 메이커 소스 코드">소스 코드</a></p></li></ul></section>
+<section class="group" id="make" aria-labelledby="make-h"><header><h3 id="make-h">그림과 굿즈</h3><p>그림을 그리거나, 가진 그림을 굿즈로 바꿉니다.</p></header>
+<ul class="cards"><li class="card" data-k="다각형 그림 툴 점을 찍어 다각형을 쌓는 그림 도구입니다. 밑그림을 깔 수 있습니다. 드로잉 로우폴리 레이어 polygon "><div class="pic"><img src="img/polygon.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/polygon/">다각형 그림 툴</a></h4><p>점을 찍어 다각형을 쌓는 그림 도구입니다. 밑그림을 깔 수 있습니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-08-12">2026.08.12</time></span><span>업데이트 <time datetime="2026-08-17">2026.08.17</time></span></span><a href="https://github.com/bbyut/polygon" aria-label="다각형 그림 툴 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="익명 콜라주 편지 생성기 잡지를 오려 붙인 듯한 예고장을 만듭니다. 협박 괴도 글자 collage-letter  콜라주 예고장 Roll20"><div class="pic"><img src="img/collage-letter.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/collage-letter/">익명 콜라주 편지 생성기</a></h4><p>잡지를 오려 붙인 듯한 예고장을 만듭니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-08-05">2026.08.05</time></span><span>업데이트 <time datetime="2026-08-05">2026.08.05</time></span></span><a href="https://github.com/bbyut/collage-letter" aria-label="익명 콜라주 편지 생성기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="사이버 아크릴 굿즈 공방 그림을 아크릴 스탠드, 쉐이커, 디오라마로 만들어 돌려 봅니다. 3D 쁏크릴 입체 스탠드 메이커 glb acrylic-goods  아크릴굿즈 3D 쉐이커"><div class="pic"><img src="img/acrylic-goods.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/acrylic-goods/">사이버 아크릴 굿즈 공방</a></h4><p>그림을 아크릴 스탠드, 쉐이커, 디오라마로 만들어 돌려 봅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-06-01">2026.06.01</time></span><span>업데이트 <time datetime="2026-06-01">2026.06.01</time></span></span><a href="https://github.com/bbyut/acrylic-goods" aria-label="사이버 아크릴 굿즈 공방 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="선물이야! 동물 친구 선물을 안은 동물 친구를 꾸밉니다. 눈이 마우스를 따라옵니다. 발렌타인 커스터마이징 gift-for-you "><div class="pic"><img src="img/gift-for-you.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/gift-for-you/">선물이야! 동물 친구</a></h4><p>선물을 안은 동물 친구를 꾸밉니다. 눈이 마우스를 따라옵니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-02-13">2026.02.13</time></span><span>업데이트 <time datetime="2026-02-13">2026.02.13</time></span></span><a href="https://github.com/bbyut/gift-for-you" aria-label="선물이야! 동물 친구 소스 코드">소스 코드</a></p></li></ul></section>
+<section class="group" id="text" aria-labelledby="text-h"><header><h3 id="text-h">TRPG와 글</h3><p>세션 로그와 긴 글을 읽기 좋게 다듬습니다.</p></header>
+<ul class="cards"><li class="card" data-k="Roll20 로그 백업 툴 Roll20 채팅 로그를 블로그에 올릴 수 있는 HTML로 정리합니다. ORPG 롤이공 티스토리 chat-log-backup "><div class="pic"><img src="img/chat-log-backup.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/chat-log-backup/">Roll20 로그 백업 툴</a></h4><p>Roll20 채팅 로그를 블로그에 올릴 수 있는 HTML로 정리합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-08-10">2026.08.10</time></span><span>업데이트 <time datetime="2026-08-10">2026.08.10</time></span></span><a href="https://github.com/bbyut/chat-log-backup" aria-label="Roll20 로그 백업 툴 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="텍스트 궤적 생성기 글자를 원, 나선, 하트나 직접 그린 선을 따라 배치합니다. 트위터 글자 그림 text-path-generator "><div class="pic"><img src="img/text-path-generator.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/text-path-generator/">텍스트 궤적 생성기</a></h4><p>글자를 원, 나선, 하트나 직접 그린 선을 따라 배치합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-08-05">2026.08.05</time></span><span>업데이트 <time datetime="2026-08-06">2026.08.06</time></span></span><a href="https://github.com/bbyut/text-path-generator" aria-label="텍스트 궤적 생성기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="시나리오 후기 구절판 다녀온 시나리오의 후기를 아홉 칸에 모아 저장합니다. ORPG 기록 scenario-review "><div class="pic"><img src="img/scenario-review.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/scenario-review/">시나리오 후기 구절판</a></h4><p>다녀온 시나리오의 후기를 아홉 칸에 모아 저장합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-07-29">2026.07.29</time></span><span>업데이트 <time datetime="2026-07-30">2026.07.30</time></span></span><a href="https://github.com/bbyut/scenario-review" aria-label="시나리오 후기 구절판 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="텍스트 상자 생성기 채팅창에 붙여 넣는 테두리 상자와 표를 글자로 그립니다. ORPG 핸드아웃 TextBoxGen "><div class="pic"><img src="img/TextBoxGen.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/TextBoxGen/">텍스트 상자 생성기</a></h4><p>채팅창에 붙여 넣는 테두리 상자와 표를 글자로 그립니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-03-02">2026.03.02</time></span><span>업데이트 <time datetime="2026-03-02">2026.03.02</time></span></span><a href="https://github.com/bbyut/TextBoxGen" aria-label="텍스트 상자 생성기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="글타래 뷰어 긴 글을 140자 단위 타래로 나눠 미리 봅니다. 트위터 X 스레드 text-thread-maker "><div class="pic"><img src="img/text-thread-maker.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/text-thread-maker/">글타래 뷰어</a></h4><p>긴 글을 140자 단위 타래로 나눠 미리 봅니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-02-18">2026.02.18</time></span><span>업데이트 <time datetime="2026-02-18">2026.02.18</time></span></span><a href="https://github.com/bbyut/text-thread-maker" aria-label="글타래 뷰어 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="코코포리아 로그 EPUB 변환기 세션 로그를 인물별 색을 살린 대본집 전자책으로 바꿉니다. ORPG 전자책 일본어 CcfoliaLogConverter "><div class="pic"><img src="img/CcfoliaLogConverter.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/CcfoliaLogConverter/">코코포리아 로그 EPUB 변환기</a></h4><p>세션 로그를 인물별 색을 살린 대본집 전자책으로 바꿉니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-01-12">2026.01.12</time></span><span>업데이트 <time datetime="2026-01-12">2026.01.12</time></span></span><a href="https://github.com/bbyut/CcfoliaLogConverter" aria-label="코코포리아 로그 EPUB 변환기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="TransEditor 원문과 번역을 문장 단위로 나란히 놓고 편집합니다. 번역 에디터 TransEditor "><div class="pic"><img src="img/TransEditor.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/TransEditor/">TransEditor</a></h4><p>원문과 번역을 문장 단위로 나란히 놓고 편집합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2025-12-05">2025.12.05</time></span><span>업데이트 <time datetime="2025-12-05">2025.12.05</time></span></span><a href="https://github.com/bbyut/TransEditor" aria-label="TransEditor 소스 코드">소스 코드</a></p></li></ul></section>
+<section class="group" id="etc" aria-labelledby="etc-h"><header><h3 id="etc-h">생활과 기타</h3><p>필요해서 만든 것들입니다.</p></header>
+<ul class="cards"><li class="card" data-k="그림 작업 기록기 그림을 그리는 동안의 클릭과 획을 세는 PC 프로그램입니다. 파이썬 드로잉 통계 drawing-tracker PC 프로그램"><div class="pic"><span class="plate">PC 프로그램</span></div>
+<h4><a href="https://github.com/bbyut/drawing-tracker">그림 작업 기록기</a></h4><p>그림을 그리는 동안의 클릭과 획을 세는 PC 프로그램입니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-06-26">2026.06.26</time></span><span>업데이트 <time datetime="2026-06-26">2026.06.26</time></span></span></p></li>
+<li class="card" data-k="가치 환산기 사고 싶은 물건이 커피 몇 잔 값인지 계산합니다. 돈 저축 계산기 value-scale "><div class="pic"><img src="img/value-scale.webp" width="640" height="427" alt="" loading="lazy"></div>
+<h4><a href="https://bbyut.com/value-scale/">가치 환산기</a></h4><p>사고 싶은 물건이 커피 몇 잔 값인지 계산합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-06-03">2026.06.03</time></span><span>업데이트 <time datetime="2026-06-03">2026.06.03</time></span></span><a href="https://github.com/bbyut/value-scale" aria-label="가치 환산기 소스 코드">소스 코드</a></p></li>
+<li class="card" data-k="SyncTube 유튜브를 함께 보는 동시 재생 방입니다. 직접 설치해 쓰는 소스 코드로 공개합니다. 유튜브 동시 시청 Firebase SyncTube 소스 코드"><div class="pic"><span class="plate">소스 코드</span></div>
+<h4><a href="https://github.com/bbyut/SyncTube">SyncTube</a></h4><p>유튜브를 함께 보는 동시 재생 방입니다. 직접 설치해 쓰는 소스 코드로 공개합니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-05-11">2026.05.11</time></span><span>업데이트 <time datetime="2026-05-11">2026.05.11</time></span></span></p></li>
+<li class="card" data-k="Xheet Theme X 타임라인을 스프레드시트처럼 보이게 바꿉니다. 트위터 엑셀 크롬 XheetTheme 브라우저 확장"><div class="pic"><span class="plate">브라우저 확장</span></div>
+<h4><a href="https://github.com/bbyut/XheetTheme">Xheet Theme</a></h4><p>X 타임라인을 스프레드시트처럼 보이게 바꿉니다.</p>
+<p class="meta"><span class="dates"><span>공개 <time datetime="2026-02-28">2026.02.28</time></span><span>업데이트 <time datetime="2026-02-28">2026.02.28</time></span></span></p></li></ul></section>
+</div></div></section>
+</main>
+
+<style>
+.about{background:var(--forest);color:#eef6e6;padding-block:clamp(44px,6vw,80px) 32px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px clamp(32px,6vw,88px)}.cols p{margin-top:16px;max-width:34em}
+.links a{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:baseline;padding:16px 0;border-top:1px solid #3e6a56;text-decoration:none}.links li:last-child a{border-bottom:1px solid #3e6a56}.links b{font:400 23px "Do Hyeon","Pretendard Variable",sans-serif}.links a:hover span{text-decoration:underline}.links span span{display:block;color:#bcd3c4;font-size:15px}
+.foot{margin-top:44px;color:#bcd3c4;font-size:14px}
+@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="about" id="about"><div class="wrap"><div class="cols"><div><h2>소개와 연락처</h2><p>친구모아 같은 관찰형 게임과 TRPG에서 얻은 아이디어를 웹에서 바로 돌아가는 형태로 만듭니다. 웹 작품은 설치 없이 열립니다.</p><p>오류 제보나 작업 문의는 X로 보내 주세요.</p></div>
+<ul class="links"><li><a href="https://x.com/bb_uu_t"><b>X</b><span>@bb_uu_t <span>문의와 새 소식</span></span></a></li><li><a href="https://www.postype.com/@bbyutt"><b>포스타입</b><span>@bbyutt <span>사용법과 TRPG 자료</span></span></a></li><li><a href="https://github.com/bbyut"><b>GitHub</b><span>@bbyut <span>공개 소스 코드</span></span></a></li></ul></div>
+<p class="foot">닌텐도와 관련된 작품은 비공식 팬 도구이며 Nintendo와 관계가 없습니다. 화면 속 이름과 그림은 예시입니다.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),q=$('q'),chips=[...document.querySelectorAll('.chip')],groups=[...document.querySelectorAll('.group')],cards=[...document.querySelectorAll('.card')];
+const CHO='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+const cho=s=>[...s].map(c=>{const n=c.charCodeAt(0)-44032;return n>=0&&n<11172?CHO[Math.floor(n/588)]:c}).join('');
+const flat=s=>s.toLowerCase().normalize('NFC').replace(/[\s·,.]/g,'');
+for(const c of cards){c.k=flat(c.dataset.k);c.c=flat(cho(c.querySelector('h4').textContent))}
+let g='';
+const show=()=>{
+  const words=q.value.toLowerCase().split(/\s+/).map(flat).filter(Boolean);let n=0;
+  for(const c of cards){const ok=words.every(w=>/^[ㄱ-ㅎ]+$/.test(w)?c.c.includes(w):c.k.includes(w));c.hidden=!ok}
+  for(const s of groups){const k=s.querySelectorAll('.card:not([hidden])').length;s.hidden=(g&&s.id!==g)||!k;if(!s.hidden)n+=k}
+  for(const a of chips)a.dataset.g===g?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');
+  $('none').hidden=n>0;$('clear').hidden=!q.value;
+  const on=q.value.trim()||g;$('status').classList.toggle('vh',!on);
+  $('status').textContent=on?`작품 ${n}개`:`전체 작품 ${n}개`;
+};
+const top=()=>{const y=$('works').getBoundingClientRect().top+scrollY+$('works-h').parentNode.offsetHeight+60;if(scrollY>y)scrollTo({top:y,behavior:'instant'})};
+const pick=(id,move)=>{g=id;show();if(move)top();const a=chips.find(a=>a.dataset.g===id),b=$('chips');b.scrollTo({left:a.offsetLeft-b.offsetLeft-20,behavior:'smooth'})};
+$('chips').addEventListener('click',e=>{const a=e.target.closest('.chip');if(!a)return;e.preventDefault();pick(a.dataset.g,true);try{history.replaceState(null,'',a.hash)}catch{}});
+q.addEventListener('input',()=>{if(q.value&&g){g='';try{history.replaceState(null,'','#works')}catch{}}show();top()});
+const wipe=()=>{q.value='';show();q.focus()};
+$('clear').addEventListener('click',wipe);$('reset').addEventListener('click',()=>{q.value='';pick('',true)});
+q.addEventListener('keydown',e=>{if(e.key==='Escape')wipe()});
+addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){e.preventDefault();q.focus()}});
+const route=()=>{const id=location.hash.slice(1);if(groups.some(s=>s.id===id)){pick(id);$('works').scrollIntoView({behavior:'instant'})}};
+addEventListener('hashchange',route);
+$('find').hidden=false;show();route();
+const web=cards.filter(c=>c.querySelector('img')).map(c=>c.querySelector('h4 a').href),deal=()=>$('lucky').href=web[Math.floor(Math.random()*web.length)];
+deal();$('lucky').addEventListener('click',()=>setTimeout(deal,50));addEventListener('pageshow',deal);
+$('glyph').addEventListener('click',()=>{for(const e of document.querySelectorAll('.l,.r')){e.style.animation='none';e.getBoundingClientRect();e.style.animation=''}});
+}
+</script>
+</body>
+</html>
