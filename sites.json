@@ -52,7 +52,6 @@
     { "repo": "paper-doll-studio", "name": "팔랑팔랑 스튜디오", "group": "motion", "added": "2026.08.21", "updated": "2026.08.21", "text": "레이어 그림에 관절을 달아 종이 인형처럼 움직입니다.", "tags": "애니메이션 관절 종이 공예" },
     { "repo": "Typewriter-apng", "name": "텍스트 애니메이션 생성기", "group": "motion", "added": "2026.04.10", "updated": "2026.08.21", "text": "타자기, 글리치, 엔딩 크레딧, 노래방 효과를 글자에 입힙니다.", "tags": "타이포 자막" },
     { "repo": "snowglobe", "name": "스노우볼 메이커", "group": "motion", "added": "2026.07.16", "updated": "2026.07.17", "text": "내 그림이 든 3D 스노우볼에 눈을 내립니다.", "tags": "굿즈 입체 겨울" },
-    { "repo": "Motion-Preview", "name": "모션 갤러리", "group": "motion", "added": "2026.05.13", "updated": "2026.05.15", "text": "TRPG 주사위 컷인과 글자 모션 샘플을 골라 봅니다.", "tags": "컷인 키네틱 타이포그래피" },
     { "repo": "7-Segment", "name": "7-Segment 디지털 시계 메이커", "group": "motion", "added": "2026.04.23", "updated": "2026.04.23", "text": "빛나는 디지털 숫자로 카운트다운 이미지를 만듭니다.", "tags": "타이머 시계 네온" },
     { "repo": "GIF-Combiner", "name": "GIF 이어붙이기", "group": "motion", "added": "2026.05.14", "updated": "2026.05.14", "text": "GIF 여러 개의 프레임을 맞춰 한 장으로 합칩니다.", "tags": "움짤 합치기" },
     { "repo": "video-to-pic", "name": "동영상 이미지 변환기", "group": "motion", "added": "2026.08.20", "updated": "2026.08.20", "text": "동영상에서 필요한 구간만 APNG, WebP, GIF로 바꿉니다.", "tags": "움짤 변환" },
